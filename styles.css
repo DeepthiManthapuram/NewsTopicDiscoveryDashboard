@@ -1,0 +1,24 @@
+body {
+    background-color: #f8f9fc;
+}
+
+h1 {
+    color: #6a0dad;
+}
+
+h2, h3 {
+    color: #4b0082;
+}
+
+.stButton > button {
+    background-color: #6a0dad;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+.stMetric {
+    background-color: #f3e8ff;
+    padding: 10px;
+    border-radius: 10px;
+}
